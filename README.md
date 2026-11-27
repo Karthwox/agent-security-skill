@@ -75,7 +75,7 @@ Study materials, prompts and results are in the [replication archive](https://do
 
 ## Versions
 
-- **`v0.4-paper`** (tag): the exact version evaluated in the paper, kept unchanged for reproducibility. Its internal name was `vibe-skill`.
+- **[`v0.4-paper`](https://github.com/Karthwox/agent-security-skill/tree/v0.4-paper)** (branch): the exact version evaluated in the paper, kept unchanged for reproducibility. Its internal name was `vibe-skill`.
 - **`main`**: the same rules, renamed to `agent-security-skill`, with a few outdated cross-references fixed. No rule has changed.
 
 ## Citation

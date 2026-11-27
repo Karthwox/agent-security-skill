@@ -1,9 +1,9 @@
 ---
-name: vibe-skill
+name: agent-security-skill
 description: Use when building, changing, deploying or reviewing a web app or API, especially anything with user accounts, a database, file uploads, paid AI or API calls, email or SMS, public forms, or delete/destructive actions. Applies security rules while you write code, keeps a SECURITY.md decision record, gates going public, and audits existing projects.
 ---
 
-# vibe-skill
+# agent-security-skill
 
 Short router. Load only the file the task touches. When unsure whether a rule applies, apply it.
 

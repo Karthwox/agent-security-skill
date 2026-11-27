@@ -30,7 +30,7 @@ Everything in this file applies by default. The one exception: while a project i
 
 **Recording a deferral.** Add one line to the deferral register in `SECURITY.md`: what is deferred and the condition that ends it. The default condition is "before the project is exposed."
 
-**Exposure.** A project is exposed if anyone else can, or might be able to, reach it, or if it holds real data. If you aren't sure, treat it as exposed. Stop before any action that likely exposes it: deploy or publish commands, tunnels or public host flags, sharing a link, a non-local database or backend, live payment keys, real or user-supplied data, a hosted agent environment, or the user mentioning launch, customers, or a demo link. Tell the user in one message what the action exposes and which deferrals are open, then clear each one or record it as an accepted risk with the date. The full procedure is in `gate.md` (not yet written).
+**Exposure.** A project is exposed if anyone else can, or might be able to, reach it, or if it holds real data. If you aren't sure, treat it as exposed. Stop before any action that likely exposes it: deploy or publish commands, tunnels or public host flags, sharing a link, a non-local database or backend, live payment keys, real or user-supplied data, a hosted agent environment, or the user mentioning launch, customers, or a demo link. Tell the user in one message what the action exposes and which deferrals are open, then clear each one or record it as an accepted risk with the date. The full procedure is in `references/gate.md`.
 
 **The dev-only login stub.** Use it so prototyping isn't slowed by login screens. It must return an identity shaped like the real session, so the access-control code is exercised, and it must be impossible to run in production.
 
@@ -143,7 +143,7 @@ Version-sensitive; confirm in current docs.
 
 - **Managed providers: settings to find and check** (names and locations vary): email confirmation required (not switched off for convenience and forgotten), breached-password protection if offered, minimum password length, MFA enabled or offered, exact-match redirect and callback URLs, session and token lifetimes, refresh token rotation, rate limits for sign-in, one-time codes, and email sending, unused sign-in methods and anonymous sign-in disabled, and the admin or secret key kept server-only.
 - **Framework middleware** is a convenience layer. Always verify the session again where data is read or written.
-- **Custom auth** also needs CSRF protection for cookie sessions (see the web hardening file, not yet written).
+- **Custom auth** also needs CSRF protection for cookie sessions (see `cross-origin.md`).
 - **Platform-verified tokens:** when a provider's JWT is verified by the platform for database policies, your own server code must still verify tokens it relies on.
 
 ## Step 3: Verify
@@ -197,4 +197,4 @@ git grep -nE "redirect\(.*(req\.(query|body)|searchParams)"
 - `access-control.md`: authorization after authentication, and identity taken from the session.
 - `secrets.md`: signing keys and OAuth client secrets.
 - `abuse-controls.md`: throttling, challenges, and per-target limits on login, reset, and code endpoints.
-- Web hardening (not yet written): CSRF, CORS, and security headers.
+- `cross-origin.md`: CSRF, CORS, cookies, and security headers.
